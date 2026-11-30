@@ -45,7 +45,7 @@ include './languages/'.$sLanguage.'/'.basename($_SERVER["PHP_SELF"]);
 
 include 'database.php';
 //get visitorID
-if(isset($_GET["visitorID"]) && !empty($_GET["visitorID"])) {
+if(isset($_GET["visitorID"]) && !empty($_GET["visitorID"]) && is_numeric($_GET["visitorID"])) {
 	$visitorID = $_GET["visitorID"] ;
 	//now spit out the badge data
 
