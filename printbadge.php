@@ -47,9 +47,12 @@ include 'database.php';
 //get visitorID
 if(isset($_GET["visitorID"]) && !empty($_GET["visitorID"])) {
 	$visitorID = $_GET["visitorID"] ;
-	//now spit out the badge data
+	//Read and prepare badge data for output.
 
-	$result = mysqli_query($database_link, "SELECT FirstName, LastName, Company, Visiting, Legal FROM $table WHERE visitorID = $visitorID ORDER by inDate DESC LIMIT 1");
+	$statement = mysqli_prepare($database_link, "SELECT FirstName, LastName, Company, Visiting, Legal FROM $table WHERE visitorID = ? ORDER by inDate DESC LIMIT 1");
+	mysqli_stmt_bind_param($statement, "i", $visitorID);
+	mysqli_stmt_execute($statement);
+	$result = mysqli_stmt_get_result($statement);
 	
 	$sThisCompanyShortName = "";
 	$sVisitorBadgeText = "";

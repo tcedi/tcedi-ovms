@@ -147,7 +147,14 @@ Legend:
 [?] = Information
 
 
+T.C.E.D.I. Open Visitors Management System 0.15 Release Candidate 1 (2026-12-03)
+
+[*] README.TXT has been updated.
+[#] Security fix in printbadge.php by using prepared statement. Original fix contributed by Peter Wilfahrt (p-w).
+[*] Comment improved in printbage.php.
+
 T.C.E.D.I. Open Visitors Management System 0.15 BETA 2 (2025-11-04)
+
 [*] README.TXT has been updated.
 [#] Scope issues introduced with Badgeless mode support have been fixed.
 [*] English punctuation has been improved in main.php.
