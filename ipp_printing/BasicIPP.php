@@ -345,7 +345,7 @@ class BasicIPP
   $this->setup->charset = 1;
  }
 
- public function setLanguage($language = 'en_us') 
+ public function setLanguage($language = 'en-us')
  {
   $language = strtolower($language);
   $this->meta->language = chr(0x48) // natural-language type | value-tag
@@ -1522,7 +1522,7 @@ class BasicIPP
    }
   }
   if (!isset($this->setup->copies)) self::setCopies(1);
-  if (!isset($this->setup->language)) self::setLanguage('en_us');
+  if (!isset($this->setup->language)) self::setLanguage('en-us');
   if (!isset($this->setup->mime_media_type)) self::setMimeMediaType();
   if (!isset($this->setup->jobname)) self::setJobName();
   unset($this->setup->jobname);

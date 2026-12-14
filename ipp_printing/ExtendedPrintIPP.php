@@ -145,7 +145,7 @@ class ExtendedPrintIPP extends PrintIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -233,7 +233,7 @@ class ExtendedPrintIPP extends PrintIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -508,7 +508,7 @@ class ExtendedPrintIPP extends PrintIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -597,7 +597,7 @@ class ExtendedPrintIPP extends PrintIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -665,7 +665,7 @@ class ExtendedPrintIPP extends PrintIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -750,7 +750,7 @@ class ExtendedPrintIPP extends PrintIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -822,7 +822,7 @@ class ExtendedPrintIPP extends PrintIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -903,7 +903,7 @@ class ExtendedPrintIPP extends PrintIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -1022,7 +1022,7 @@ class ExtendedPrintIPP extends PrintIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -1176,7 +1176,7 @@ class ExtendedPrintIPP extends PrintIPP {
             self::setCopies(1);
         
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->setup->mime_media_type))
             self::setMimeMediaType();
@@ -1273,7 +1273,7 @@ class ExtendedPrintIPP extends PrintIPP {
             $this->meta->copies = "";
         
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->setup->mime_media_type))
             $this->meta->mime_media_type = "";
@@ -1374,7 +1374,7 @@ class ExtendedPrintIPP extends PrintIPP {
             $this->meta->copies = "";
         
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->setup->mime_media_type))
             $this->meta->mime_media_type = "";

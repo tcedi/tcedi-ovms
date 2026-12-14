@@ -229,7 +229,7 @@ class PrintIPP extends BasicIPP {
             self::setCopies(1);
         
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->setup->mime_media_type))
             self::setMimeMediaType();
@@ -351,7 +351,7 @@ class PrintIPP extends BasicIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -436,7 +436,7 @@ class PrintIPP extends BasicIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -591,7 +591,7 @@ class PrintIPP extends BasicIPP {
             self::setCharset('us-ascii');
             
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
 
         if (!isset($this->meta->username))
             self::setUserName();
@@ -1850,7 +1850,7 @@ class PrintIPP extends BasicIPP {
         if (!isset($this->setup->datatype))
             self::setBinary();
         if (!isset($this->setup->language))
-            self::setLanguage('en_us');
+            self::setLanguage('en-us');
         if (!$this->requesting_user)   
             self::setUserName();
         if (!isset($this->meta->message))

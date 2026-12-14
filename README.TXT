@@ -147,6 +147,12 @@ Legend:
 [?] = Information
 
 
+T.C.E.D.I. Open Visitors Management System 0.15 Release Candidate 2 (2026-12-14)
+[*] README.TXT has been updated.
+[#] Fixes in BasicIPP.php, ExtendedPrintIPP.php and PrintIPP.php to avoid bad request error due to
+    invalid attribute-natural-language for lowercase POSIX like locale identifier "en_us" which is now rejected by
+    CVE-2026-61702 patches in CUPS 2.4.20+.
+
 T.C.E.D.I. Open Visitors Management System 0.15 Release Candidate 1 (2026-12-03)
 
 [*] README.TXT has been updated.
